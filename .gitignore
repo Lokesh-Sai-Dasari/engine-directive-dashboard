@@ -1,0 +1,4 @@
+data/
+out/
+.phpunit.cache/
+spec*.json
