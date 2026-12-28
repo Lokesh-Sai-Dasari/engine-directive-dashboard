@@ -2,8 +2,6 @@
 
 When a safety problem is found in an aircraft engine, the FAA issues an *airworthiness directive*: a legal order to inspect or replace something. Directives are regularly replaced by newer ones, and following an old one means doing the wrong inspection. This small PHP website collects 21 years of engine directives, shows which have been replaced, and traces the history of each.
 
-Built with AI pair-programming (Claude Code); I reviewed and ran it.
-
 ![The dashboard: directives per year, directives by maker, and a search list](docs/app.png)
 
 ## What it found
